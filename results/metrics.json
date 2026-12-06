@@ -1,0 +1,140 @@
+{
+  "data": {
+    "proteins": 59087,
+    "distinct_model_inputs": 58397,
+    "truncated_proteins": 6283,
+    "median_sequence_length": 430.0,
+    "split_proteins": {
+      "train": 41356,
+      "dev": 8880,
+      "test": 8851
+    },
+    "split_groups": {
+      "train": 40877,
+      "dev": 8760,
+      "test": 8760
+    },
+    "species": {
+      "Homo sapiens": 17162,
+      "Mus musculus": 12508,
+      "Arabidopsis thaliana": 11863,
+      "Saccharomyces cerevisiae": 5520,
+      "Rattus norvegicus": 4909,
+      "Drosophila melanogaster": 3201,
+      "Caenorhabditis elegans": 2540,
+      "Danio rerio": 1384
+    },
+    "labels": {
+      "MF": 300,
+      "BP": 300,
+      "CC": 300
+    }
+  },
+  "run": {
+    "seed": 42,
+    "group_limit": null,
+    "max_length": 1022,
+    "token_budget": 8192,
+    "terms_per_aspect": 300,
+    "min_support": 8,
+    "epochs": 20,
+    "best_epoch": 19,
+    "model_id": "facebook/esm2_t6_8M_UR50D",
+    "model_revision": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+    "embedding_dimensions": 320,
+    "device": "cuda",
+    "hardware": "NVIDIA GeForce RTX 4060",
+    "torch": "2.8.0+cu128",
+    "embedding_seconds": 169.2,
+    "training_seconds": 4.1,
+    "elapsed_seconds": 181.8
+  },
+  "metrics": {
+    "frequency": {
+      "MF": {
+        "local_fmax": 0.3908092816886619,
+        "local_fmax_threshold": 0.23,
+        "dev_optimal_threshold": 0.23,
+        "test_at_dev_threshold": {
+          "threshold": 0.23,
+          "precision": 0.7713730931282043,
+          "recall": 0.2616981565952301,
+          "f": 0.3908092816886619
+        },
+        "test_proteins": 6697,
+        "test_ia_coverage": 0.8082837462425232
+      },
+      "BP": {
+        "local_fmax": 0.2366840276590131,
+        "local_fmax_threshold": 0.1,
+        "dev_optimal_threshold": 0.1,
+        "test_at_dev_threshold": {
+          "threshold": 0.1,
+          "precision": 0.24595530331134796,
+          "recall": 0.22808632254600525,
+          "f": 0.2366840276590131
+        },
+        "test_proteins": 6801,
+        "test_ia_coverage": 0.5473527908325195
+      },
+      "CC": {
+        "local_fmax": 0.3539990792676915,
+        "local_fmax_threshold": 0.15,
+        "dev_optimal_threshold": 0.15,
+        "test_at_dev_threshold": {
+          "threshold": 0.15,
+          "precision": 0.31442758440971375,
+          "recall": 0.4049649238586426,
+          "f": 0.3539990792676915
+        },
+        "test_proteins": 6850,
+        "test_ia_coverage": 0.9127712845802307
+      },
+      "mean_local_fmax": 0.3271641295384555,
+      "mean_test_at_dev_threshold": 0.3271641295384555
+    },
+    "esm2_mlp": {
+      "MF": {
+        "local_fmax": 0.579548367094593,
+        "local_fmax_threshold": 0.25,
+        "dev_optimal_threshold": 0.23,
+        "test_at_dev_threshold": {
+          "threshold": 0.23,
+          "precision": 0.7168217897415161,
+          "recall": 0.4861261546611786,
+          "f": 0.579353116393432
+        },
+        "test_proteins": 6697,
+        "test_ia_coverage": 0.8082837462425232
+      },
+      "BP": {
+        "local_fmax": 0.3152566336242182,
+        "local_fmax_threshold": 0.13,
+        "dev_optimal_threshold": 0.12,
+        "test_at_dev_threshold": {
+          "threshold": 0.12,
+          "precision": 0.32935449481010437,
+          "recall": 0.30179622769355774,
+          "f": 0.31497371567068183
+        },
+        "test_proteins": 6801,
+        "test_ia_coverage": 0.5473527908325195
+      },
+      "CC": {
+        "local_fmax": 0.5347481566262998,
+        "local_fmax_threshold": 0.21,
+        "dev_optimal_threshold": 0.24,
+        "test_at_dev_threshold": {
+          "threshold": 0.24,
+          "precision": 0.5872523784637451,
+          "recall": 0.4874485433101654,
+          "f": 0.5327162387933697
+        },
+        "test_proteins": 6850,
+        "test_ia_coverage": 0.9127712845802307
+      },
+      "mean_local_fmax": 0.476517719115037,
+      "mean_test_at_dev_threshold": 0.47568102361916115
+    }
+  }
+}
